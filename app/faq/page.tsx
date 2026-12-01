@@ -64,10 +64,6 @@ const FAQS: Faq[] = [
     a: "No. Pixley is not affiliated with or endorsed by YouTube or Google.",
   },
   {
-    q: "Is Pixley related to other apps named Pixley?",
-    a: "No. Pixley at usepixley.com is not affiliated with other apps or companies named Pixley.",
-  },
-  {
     q: "How do I contact Pixley?",
     a: "Email support@usepixley.com.",
   },

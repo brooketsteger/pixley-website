@@ -58,7 +58,7 @@ export default function AnswerPage({
           />
         )}
 
-        <article className="max-w-3xl">
+        <article className="mx-auto max-w-3xl">
           <p className="text-sm font-medium uppercase tracking-wide text-warmbrown">
             {eyebrow}
           </p>

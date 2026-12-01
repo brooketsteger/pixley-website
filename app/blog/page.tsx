@@ -30,7 +30,6 @@ function formatDate(iso: string): string {
 
 export default async function BlogIndexPage() {
   const posts = await getAllPosts();
-  const [featured, ...rest] = posts;
 
   return (
     <>
@@ -49,73 +48,37 @@ export default async function BlogIndexPage() {
             No posts yet — check back soon.
           </p>
         ) : (
-          <div className="mt-12 space-y-12">
-            {featured && (
+          <div className="mt-12 space-y-8">
+            {posts.map((post) => (
               <Link
-                href={`/blog/${featured.slug}`}
+                key={post.slug}
+                href={`/blog/${post.slug}`}
                 className="group block overflow-hidden rounded-card border border-sand bg-white/40 transition-shadow hover:shadow-lg md:flex"
               >
-                {featured.coverImage && (
+                {post.coverImage && (
                   <div className="md:w-1/2">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src={featured.coverImage}
+                      src={post.coverImage}
                       alt=""
                       className="h-56 w-full object-cover md:h-full"
                     />
                   </div>
                 )}
-                <div
-                  className={`p-8 ${featured.coverImage ? "md:w-1/2" : ""}`}
-                >
+                <div className={`p-8 ${post.coverImage ? "md:w-1/2" : ""}`}>
                   <p className="text-sm font-medium text-coral">
-                    {formatDate(featured.date)}
+                    {formatDate(post.date)}
                   </p>
                   <h2 className="mt-2 text-2xl font-bold text-cocoa group-hover:text-coral md:text-3xl">
-                    {featured.title}
+                    {post.title}
                   </h2>
-                  <p className="mt-3 text-warmbrown">{featured.excerpt}</p>
+                  <p className="mt-3 text-warmbrown">{post.excerpt}</p>
                   <span className="mt-4 inline-block font-medium text-coral">
                     Read more →
                   </span>
                 </div>
               </Link>
-            )}
-
-            {rest.length > 0 && (
-              <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-                {rest.map((post) => (
-                  <Link
-                    key={post.slug}
-                    href={`/blog/${post.slug}`}
-                    className="group flex flex-col overflow-hidden rounded-card border border-sand bg-white/40 transition-shadow hover:shadow-lg"
-                  >
-                    {post.coverImage && (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img
-                        src={post.coverImage}
-                        alt=""
-                        className="h-44 w-full object-cover"
-                      />
-                    )}
-                    <div className="flex flex-1 flex-col p-6">
-                      <p className="text-sm font-medium text-coral">
-                        {formatDate(post.date)}
-                      </p>
-                      <h3 className="mt-2 text-xl font-bold text-cocoa group-hover:text-coral">
-                        {post.title}
-                      </h3>
-                      <p className="mt-2 flex-1 text-sm text-warmbrown">
-                        {post.excerpt}
-                      </p>
-                      <span className="mt-4 text-sm font-medium text-coral">
-                        Read more →
-                      </span>
-                    </div>
-                  </Link>
-                ))}
-              </div>
-            )}
+            ))}
           </div>
         )}
       </main>

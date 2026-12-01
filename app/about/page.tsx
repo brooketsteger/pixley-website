@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AppStoreButton from "@/components/AppStoreButton";
@@ -191,6 +192,14 @@ export default function AboutPage() {
                 what&rsquo;s on them. Not more screen time or less.{" "}
                 <strong className="text-cocoa">Intentional</strong> screen time,
                 the kind where you can hand over the iPad and actually relax.
+              </p>
+              <p>
+                <Link
+                  href="/blog/why-we-created-pixley"
+                  className="font-bold text-coral hover:underline"
+                >
+                  Read the full story →
+                </Link>
               </p>
               <p className="pt-2 font-bold text-cocoa">— Brooke, founder of Pixley</p>
             </div>

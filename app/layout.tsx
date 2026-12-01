@@ -14,7 +14,7 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   metadataBase: new URL("https://usepixley.com"),
   title: {
-    default: "Pixley — Parental Controls for YouTube Shorts",
+    default: "Pixley — Parental Controls for YouTube",
     template: "%s | Pixley",
   },
   description:
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     "youtube for kids",
     "screen time",
     "parent approved content",
-    "child safe streaming",
+    "kid safe youtube",
     "no algorithm",
     "Pixley",
   ],
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://usepixley.com",
     siteName: "Pixley",
-    title: "Pixley — Parental Controls for YouTube Shorts",
+    title: "Pixley — Parental Controls for YouTube",
     description:
       "Pixley is an app where kids watch YouTube videos and Shorts only from channels their parent has approved, with time limits, the ability to disable Shorts and no algorithm.",
     images: [
@@ -58,13 +58,13 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Pixley — Parental Controls for YouTube Shorts",
+        alt: "Pixley — Parental Controls for YouTube",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pixley — Parental Controls for YouTube Shorts",
+    title: "Pixley — Parental Controls for YouTube",
     description:
       "Pixley is an app where kids watch YouTube videos and Shorts only from channels their parent has approved, with time limits, the ability to disable Shorts and no algorithm.",
     images: ["/og-image.png"],

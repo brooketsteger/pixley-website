@@ -18,11 +18,12 @@ export default function HomePage() {
               </p>
               <h1 className="mt-4 text-4xl font-bold leading-tight text-cocoa md:text-6xl">
                 Parental controls for{" "}
-                <span className="text-coral">YouTube Shorts</span>
+                <span className="text-coral">YouTube</span>
               </h1>
               <p className="mt-6 max-w-md text-lg text-warmbrown">
-                An app where you approve every YouTube channel.
-                No algorithm. No fear. Just the videos you&rsquo;ve said yes to.
+                Kids watch YouTube videos and Shorts only from channels you
+                approve. Set time limits, turn Shorts off, and leave the
+                algorithm out of it.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <AppStoreButton />
@@ -59,14 +60,14 @@ export default function HomePage() {
           </h2>
           <div className="grid gap-6 md:grid-cols-3">
             <FeatureCard
-              title="Approved content only"
-              body="Parents approve all content creators."
+              title="You approve every channel"
+              body="Your child sees videos and Shorts only from the YouTube channels you&rsquo;ve said yes to. No algorithm, no recommendations."
               tint="bg-coraltint"
               icon="✓"
             />
             <FeatureCard
               title="Set time limits"
-              body="Set time limits for Videos and Shorts, or turn Shorts off all together."
+              body="Set separate daily limits for regular videos and for Shorts."
               tint="bg-greentint"
               icon="⏱"
             />
@@ -93,8 +94,7 @@ export default function HomePage() {
               See it in action
             </h2>
             <p className="mt-4 text-lg text-warmbrown">
-              A calm, kid-safe streaming app where every channel was chosen
-              by you.
+              Every channel your child sees was chosen by you.
             </p>
           </div>
 

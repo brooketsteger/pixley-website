@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalLayout title="Privacy Policy" effectiveDate="October 5, 2026">
+    <LegalLayout title="Privacy Policy" effectiveDate="December 29, 2026">
       <p>
         Pixley (&ldquo;Pixley,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or
         &ldquo;us&rdquo;) respects your privacy and is committed to protecting
@@ -74,6 +74,19 @@ export default function PrivacyPolicyPage() {
           This information helps us operate, maintain, and improve the Service.
         </p>
 
+        <h3 className="text-lg font-bold">App usage measurement</h3>
+        <p>
+          We use a random identifier created for each app installation to
+          measure app usage &mdash; including which screens and features are
+          used, which videos are played and for how long, and where parents
+          drop off during sign-up or subscription &mdash; only to operate and
+          improve Pixley. This identifier is not linked to your account, name,
+          or email address. It is not used for advertising, and it is not used
+          to track you or your child across other apps or websites. We store
+          these usage records on systems we operate through our service
+          providers.
+        </p>
+
         <h3 className="text-lg font-bold">Google account information (OAuth)</h3>
         <p>
           Pixley may allow parents to sign in using Google OAuth 2.0 or connect
@@ -131,6 +144,7 @@ export default function PrivacyPolicyPage() {
             "Personalize user experience",
             "Authenticate users and maintain account security",
             "Process and manage subscriptions",
+            "Measure app usage and improve Pixley, including understanding which content families watch and for how long",
             "Improve product functionality and performance",
             "Provide customer support",
             "Comply with legal obligations",
@@ -156,7 +170,10 @@ export default function PrivacyPolicyPage() {
         />
         <p>
           Pixley does not knowingly collect personal information directly from
-          children without parental involvement.
+          children without parental involvement. App usage measurement, as
+          described above, is collected through the parent&rsquo;s device, is
+          not linked to a child&rsquo;s identity, and is not used for
+          advertising or to track children across other apps or websites.
         </p>
         <p>Parents or guardians can contact us at any time to:</p>
         <List
@@ -238,6 +255,11 @@ export default function PrivacyPolicyPage() {
           sign back in within 7 days, your account is restored. After 7 days,
           your account and all associated personal data are{" "}
           <strong>permanently purged</strong> and cannot be restored.
+        </p>
+        <p>
+          App usage records are stored under a random identifier and are not
+          linked to your account. We keep them for up to 12 months to measure
+          app usage and improve the Service, then delete them.
         </p>
         <p>
           We may retain limited information after the 7-day window only where

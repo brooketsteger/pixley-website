@@ -76,6 +76,9 @@ export default function Footer() {
           aria-label="Guides"
           className="mt-10 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm md:justify-start"
         >
+          <Link href="/youtube-without-the-algorithm" className="text-warmbrown hover:text-coral transition-colors">
+            YouTube without the algorithm
+          </Link>
           <Link href="/block-youtube-shorts-for-kids" className="text-warmbrown hover:text-coral transition-colors">
             Block YouTube Shorts for kids
           </Link>

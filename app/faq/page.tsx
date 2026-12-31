@@ -37,11 +37,11 @@ const FAQS: Faq[] = [
   },
   {
     q: "Is there an algorithm or recommended videos?",
-    a: "No. Your child only sees videos from channels you've approved. There are no recommended videos and no comments.",
+    a: "No. Pixley has no recommendation algorithm. Your child sees videos and Shorts only from channels you've approved, with no recommended videos and no comments. In the main YouTube app you can block channels, but you can't limit your child to an approved list.",
   },
   {
     q: "Does Pixley show ads or track my child?",
-    a: "Pixley shows no targeted ads and doesn't track your child's behavior. It collects only what's needed to run your account, such as your sign-in email.",
+    a: "Pixley shows no targeted ads. We do measure how the app is used, including which videos are played and for how long, so we can improve it. That usage data is anonymous: it uses a random ID that isn't linked to your account, name or email. It isn't used for advertising or to track your child across other apps or websites.",
   },
   {
     q: "How do I sign in?",

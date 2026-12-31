@@ -6,6 +6,7 @@ import AppStoreButton from "@/components/AppStoreButton";
 export type Faq = { q: string; a: string };
 
 const RELATED = [
+  { href: "/youtube-without-the-algorithm", label: "How to let kids watch YouTube without the algorithm" },
   { href: "/block-youtube-shorts-for-kids", label: "How to block YouTube Shorts for kids" },
   { href: "/youtube-kids-alternative", label: "A YouTube Kids alternative" },
   { href: "/pixley-vs-youtube-kids", label: "Pixley vs YouTube Kids" },

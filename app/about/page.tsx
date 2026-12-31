@@ -39,7 +39,7 @@ const FACTS: { label: string; value: React.ReactNode }[] = [
   { label: "Devices", value: "iPhone and iPad" },
   { label: "Price", value: "Free 7-day trial, then $1.99 a month or $14.99 a year" },
   { label: "Sign in", value: "Apple or Google" },
-  { label: "Ads and tracking", value: "No targeted ads and no behavioral tracking of your child" },
+  { label: "Ads and tracking", value: "No targeted ads. App usage is measured anonymously, only to run and improve Pixley" },
   {
     label: "Contact",
     value: (
@@ -77,7 +77,7 @@ const STEPS = [
 const LEFT_OUT = [
   { title: "No algorithm", body: "Nothing decides what comes next except you." },
   { title: "No targeted ads", body: "Your child isn’t the product." },
-  { title: "No tracking", body: "We don’t build a behavioral profile of your kid." },
+  { title: "No profile of your kid", body: "We measure app usage anonymously to improve Pixley. It’s never tied to your child." },
   { title: "No comments", body: "No strangers, no comment sections, no DMs." },
 ];
 

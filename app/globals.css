@@ -78,6 +78,15 @@ p {
   max-width: 100%;
   height: auto;
 }
+/* Substack embeds arrive with a fixed 728px width; let them fit the column. */
+.prose-pixley iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  margin: 1.75rem 0;
+}
 .prose-pixley blockquote {
   border-left: 4px solid #f6e4c6;
   padding-left: 1rem;
